@@ -1,4 +1,10 @@
-import open3d as o3d
+# open3d is optional — pure-math helpers work without it
+try:
+    import open3d as o3d
+    _O3D_AVAILABLE = True
+except ImportError:
+    o3d = None  # type: ignore
+    _O3D_AVAILABLE = False
 import numpy as np
 import copy
 import matplotlib

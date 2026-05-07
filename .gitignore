@@ -31,3 +31,11 @@ Python3.11/
 
 # Windows
 Thumbs.db
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Uploaded models (runtime files)
+backend/uploaded_model.obj
